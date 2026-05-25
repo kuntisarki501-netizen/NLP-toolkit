@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Toolkit — Natural Language Tools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Decorative SVG leaves background -->
+  <div class="leaves-bg" aria-hidden="true">
+    <svg class="leaf leaf-1" viewBox="0 0 80 120" fill="none"><path d="M40 5 C20 20 5 50 15 80 C25 110 55 115 65 85 C75 55 60 20 40 5Z" fill="#a8d5a2" opacity="0.4"/></svg>
+    <svg class="leaf leaf-2" viewBox="0 0 60 100" fill="none"><path d="M30 5 C15 18 3 40 10 65 C18 90 42 92 50 68 C58 44 45 18 30 5Z" fill="#6db96d" opacity="0.25"/></svg>
+    <svg class="leaf leaf-3" viewBox="0 0 100 80" fill="none"><path d="M5 40 C20 10 60 5 90 25 C80 55 45 75 15 65 C5 60 0 50 5 40Z" fill="#c8e6c0" opacity="0.35"/></svg>
+    <svg class="leaf leaf-4" viewBox="0 0 70 110" fill="none"><path d="M35 5 C18 22 4 48 12 76 C21 104 50 108 60 80 C70 52 55 22 35 5Z" fill="#4caf50" opacity="0.15"/></svg>
+    <svg class="leaf leaf-5" viewBox="0 0 80 120" fill="none"><path d="M40 5 C20 20 5 50 15 80 C25 110 55 115 65 85 C75 55 60 20 40 5Z" fill="#81c784" opacity="0.3"/></svg>
+    <svg class="leaf leaf-6" viewBox="0 0 60 90" fill="none"><path d="M30 4 C14 17 2 38 9 62 C17 86 40 88 48 65 C56 42 44 17 30 4Z" fill="#a5d6a7" opacity="0.2"/></svg>
+    <svg class="flower flower-1" viewBox="0 0 60 60" fill="none">
+      <circle cx="30" cy="30" r="8" fill="#ffcc80"/>
+      <ellipse cx="30" cy="12" rx="7" ry="10" fill="#ffb74d" opacity="0.7"/>
+      <ellipse cx="30" cy="48" rx="7" ry="10" fill="#ffb74d" opacity="0.7"/>
+      <ellipse cx="12" cy="30" rx="10" ry="7" fill="#ffb74d" opacity="0.7"/>
+      <ellipse cx="48" cy="30" rx="10" ry="7" fill="#ffb74d" opacity="0.7"/>
+    </svg>
+    <svg class="flower flower-2" viewBox="0 0 50 50" fill="none">
+      <circle cx="25" cy="25" r="6" fill="#f48fb1"/>
+      <ellipse cx="25" cy="10" rx="5" ry="8" fill="#f06292" opacity="0.6"/>
+      <ellipse cx="25" cy="40" rx="5" ry="8" fill="#f06292" opacity="0.6"/>
+      <ellipse cx="10" cy="25" rx="8" ry="5" fill="#f06292" opacity="0.6"/>
+      <ellipse cx="40" cy="25" rx="8" ry="5" fill="#f06292" opacity="0.6"/>
+    </svg>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="15" fill="#e8f5e9" stroke="#66bb6a" stroke-width="1.5"/>
+        <path d="M16 6 C10 10 8 18 12 24 C14 27 18 27 20 24 C24 18 22 10 16 6Z" fill="#66bb6a" opacity="0.8"/>
+        <path d="M16 6 L16 26" stroke="#fff" stroke-width="1" stroke-dasharray="2 2"/>
+      </svg>
+      <span class="logo-text">AI <em>Toolkit</em></span>
+    </div>
+    <nav class="header-nav">
+      <span class="nav-badge">Gemini 2.5 Flash</span>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">✦ Natural Language AI</p>
+      <h1 class="hero-title">Words,<br/><em>understood.</em></h1>
+      <p class="hero-desc">Summarize long texts, translate between languages, and uncover the emotion behind every sentence.</p>
+    </div>
+    <div class="hero-illustration" aria-hidden="true">
+      <svg viewBox="0 0 320 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Ground -->
+        <ellipse cx="160" cy="230" rx="140" ry="20" fill="#c8e6c0" opacity="0.5"/>
+        <!-- Tree trunk -->
+        <rect x="148" y="140" width="24" height="90" rx="8" fill="#8d6e63"/>
+        <rect x="152" y="160" width="6" height="40" rx="3" fill="#795548" opacity="0.5"/>
+        <!-- Tree canopy -->
+        <circle cx="160" cy="110" r="70" fill="#66bb6a" opacity="0.9"/>
+        <circle cx="120" cy="125" r="45" fill="#81c784"/>
+        <circle cx="200" cy="120" r="50" fill="#4caf50" opacity="0.8"/>
+        <circle cx="160" cy="80" r="50" fill="#a5d6a7"/>
+        <!-- Highlights -->
+        <circle cx="135" cy="90" r="20" fill="#c8e6c0" opacity="0.5"/>
+        <!-- Book -->
+        <rect x="100" y="185" width="55" height="38" rx="4" fill="#ff8a65"/>
+        <rect x="100" y="185" width="4" height="38" rx="2" fill="#e64a19"/>
+        <line x1="110" y1="195" x2="148" y2="195" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+        <line x1="110" y1="202" x2="148" y2="202" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+        <line x1="110" y1="209" x2="135" y2="209" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+        <!-- Girl sitting -->
+        <circle cx="127" cy="178" r="12" fill="#ffcc80"/>
+        <path d="M115 190 C115 200 120 215 127 215 C134 215 139 200 139 190Z" fill="#7986cb"/>
+        <path d="M112 195 C108 200 106 210 110 212 C114 214 118 205 120 200Z" fill="#ffcc80"/>
+        <path d="M142 195 C146 200 148 210 144 212 C140 214 136 205 134 200Z" fill="#ffcc80"/>
+        <!-- Hair -->
+        <path d="M115 175 C115 165 125 160 127 160 C132 160 140 165 139 175" fill="#5d4037"/>
+        <!-- Dog -->
+        <ellipse cx="230" cy="215" rx="22" ry="12" fill="#fff9c4"/>
+        <circle cx="248" cy="208" r="10" fill="#fff9c4"/>
+        <ellipse cx="253" cy="205" rx="5" ry="3" fill="#fff9c4"/>
+        <circle cx="252" cy="206" r="2" fill="#5d4037"/>
+        <path d="M240 203 C242 198 246 198 248 203" stroke="#bcaaa4" stroke-width="1.5" fill="none"/>
+        <!-- Butterflies -->
+        <path d="M190 100 C185 95 180 98 182 103 C184 108 190 106 190 100Z" fill="#ffcc80" opacity="0.8"/>
+        <path d="M190 100 C195 95 200 98 198 103 C196 108 190 106 190 100Z" fill="#ffb74d" opacity="0.8"/>
+        <path d="M75 140 C71 136 67 138 68 142 C70 146 75 144 75 140Z" fill="#f48fb1" opacity="0.7"/>
+        <path d="M75 140 C79 136 83 138 82 142 C80 146 75 144 75 140Z" fill="#f06292" opacity="0.7"/>
+        <!-- Sparkles -->
+        <text x="260" y="80" font-size="14" fill="#ffb74d" opacity="0.8">✦</text>
+        <text x="50" y="100" font-size="10" fill="#66bb6a" opacity="0.6">✦</text>
+        <text x="285" y="150" font-size="8" fill="#f48fb1" opacity="0.7">✦</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Tools -->
+  <section class="tools-section">
+
+    <!-- Tab Nav -->
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="summarize">
+        <span class="tab-emoji">📄</span> Summarize
+      </button>
+      <button class="tab-btn" data-tab="translate">
+        <span class="tab-emoji">🌐</span> Translate
+      </button>
+      <button class="tab-btn" data-tab="sentiment">
+        <span class="tab-emoji">💬</span> Sentiment
+      </button>
+    </div>
+
+    <!-- Panels -->
+    <div class="panels-wrap">
+
+      <!-- SUMMARIZE -->
+      <div class="panel active" id="panel-summarize">
+        <div class="panel-grid">
+          <div class="input-side">
+            <label class="field-label">Your Text</label>
+            <textarea id="sum-input" class="text-input" placeholder="Paste your article, essay, or document here..."></textarea>
+            <div class="length-row">
+              <span class="field-label small">Summary Length</span>
+              <div class="pill-group" id="sum-length">
+                <button class="pill" data-val="short">Short</button>
+                <button class="pill active" data-val="medium">Medium</button>
+                <button class="pill" data-val="long">Long</button>
+              </div>
+            </div>
+            <button class="run-btn green" id="sum-run">
+              <span>✦ Summarize</span>
+              <span class="btn-leaf">🍃</span>
+            </button>
+          </div>
+          <div class="output-side">
+            <label class="field-label">Summary</label>
+            <div class="result-card" id="sum-result">
+              <p class="placeholder-text">Your summary will bloom here...</p>
+            </div>
+            <button class="copy-btn hidden" id="sum-copy">Copy text</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANSLATE -->
+      <div class="panel" id="panel-translate">
+        <div class="panel-grid">
+          <div class="input-side">
+            <label class="field-label">Your Text</label>
+            <textarea id="tr-input" class="text-input" placeholder="Type or paste text to translate..."></textarea>
+            <div class="lang-row">
+              <span class="field-label small">Target Language</span>
+              <input type="text" id="tr-lang" class="lang-input" value="Japanese" placeholder="e.g. French, Hindi..."/>
+            </div>
+            <div class="quick-langs">
+              <button class="lang-chip" data-lang="Japanese">🇯🇵 Japanese</button>
+              <button class="lang-chip" data-lang="French">🇫🇷 French</button>
+              <button class="lang-chip" data-lang="Hindi">🇮🇳 Hindi</button>
+              <button class="lang-chip" data-lang="Arabic">🇸🇦 Arabic</button>
+              <button class="lang-chip" data-lang="Spanish">🇪🇸 Spanish</button>
+              <button class="lang-chip" data-lang="German">🇩🇪 German</button>
+            </div>
+            <button class="run-btn teal" id="tr-run">
+              <span>✦ Translate</span>
+              <span class="btn-leaf">🌸</span>
+            </button>
+          </div>
+          <div class="output-side">
+            <label class="field-label">Translation</label>
+            <div class="result-card" id="tr-result">
+              <p class="placeholder-text">Your translation will appear here...</p>
+            </div>
+            <button class="copy-btn hidden" id="tr-copy">Copy text</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SENTIMENT -->
+      <div class="panel" id="panel-sentiment">
+        <div class="panel-grid">
+          <div class="input-side">
+            <label class="field-label">Your Text</label>
+            <textarea id="se-input" class="text-input" placeholder="Write something and discover the emotion within..."></textarea>
+            <div class="toggle-row">
+              <span class="field-label small">Detailed Analysis</span>
+              <label class="toggle-switch">
+                <input type="checkbox" id="se-detailed"/>
+                <span class="toggle-track"></span>
+              </label>
+            </div>
+            <button class="run-btn orange" id="se-run">
+              <span>✦ Analyse</span>
+              <span class="btn-leaf">🦋</span>
+            </button>
+          </div>
+          <div class="output-side">
+            <label class="field-label">Sentiment</label>
+            <div class="result-card sentiment-card" id="se-result">
+              <p class="placeholder-text">The mood of your text will appear here...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Loader -->
+  <div class="loader-overlay hidden" id="loader">
+    <div class="loader-box">
+      <div class="loader-leaves">
+        <span>🍃</span><span>🌿</span><span>🍃</span>
+      </div>
+      <p class="loader-text" id="loader-text">Processing...</p>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast">Copied! 🍃</div>
+
+  <footer class="site-footer">
+    <p>Made with 🌿 using Google Gemini · Python · Flask</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
